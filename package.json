@@ -1,0 +1,36 @@
+{
+  "name": "progressionfantasyapp",
+  "version": "1.0.0",
+  "description": "Character stat tracking app for progression fantasy web serial",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/OverXelis/ProgressionFantasyApp.git"
+  },
+  "keywords": ["character", "stats", "rpg", "fantasy", "tracking"],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/OverXelis/ProgressionFantasyApp/issues"
+  },
+  "homepage": "https://github.com/OverXelis/ProgressionFantasyApp#readme",
+  "dependencies": {
+    "react": "^19.2.1",
+    "react-dom": "^19.2.1",
+    "uuid": "^13.0.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.2.7",
+    "@types/react-dom": "^19.2.3",
+    "@types/uuid": "^10.0.0",
+    "@vitejs/plugin-react": "^5.1.1",
+    "html-to-image": "^1.11.13",
+    "typescript": "^5.9.3",
+    "vite": "^7.2.6"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(git -C C:UsersbrianOneDriveDocumentsGitHubProgressionFantasyApp log --oneline)",
+      "Bash(git -C \"C:\\Users\\brian\\OneDrive\\Documents\\GitHub\\ProgressionFantasyApp\" status)",
+      "Bash(find:*)",
+      "Bash(powershell -Command:*)",
+      "Bash(dir:*)",
+      "Bash(findstr:*)",
+      "Bash(npm create:*)",
+      "Bash(npm init:*)",
+      "Bash(npm install:*)",
+      "Bash(npx tsc --noEmit)",
+      "Bash(npm run dev:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
